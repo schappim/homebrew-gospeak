@@ -1,8 +1,8 @@
 class Gospeak < Formula
   desc "CLI for text-to-speech and sound effects via OpenAI, ElevenLabs, or Deepgram"
   homepage "https://github.com/schappim/gospeak"
-  url "https://github.com/schappim/gospeak/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "6efefeaa5db48494020b834824af8ef1a9d4cfaf0a6fdd333e000eb5106c31ce"
+  url "https://github.com/schappim/gospeak/archive/refs/tags/v0.7.2.tar.gz"
+  sha256 "bb6c10ab3c61aac5afb372e0a7802b2f6638033d5d45d303faa4fb2347c22aea"
   license "MIT"
   head "https://github.com/schappim/gospeak.git", branch: "master"
 
